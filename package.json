@@ -1,8 +1,7 @@
 {
-  "name": "albert",
+  "name": "judith",
   "version": "1.0.0",
-  "description": "",
-  "main": "server.js",
+  "main": "index.server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "nodemon server.js"
@@ -10,6 +9,7 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
+  "description": "",
   "dependencies": {
     "dotenv": "^17.2.3",
     "express": "^5.1.0",

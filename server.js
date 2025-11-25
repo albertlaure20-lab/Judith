@@ -8,11 +8,11 @@ const app = express();
 const PORT = process.env.PORT;
 
 app.get("/", (req, res) => {
-     res.send("this API is working");
+  res.send("this API is working");
 });
 
-app.use("/api", userRoutes);
+app.use("/api",userRoutes);
 
 app.listen(PORT, () => {
-    console.log(`Server is running on port ${PORT}`);
+  console.log(`Server is running on port localhost:${PORT}`);
 });

@@ -2,7 +2,7 @@ import users from "../models/userModels.js";
 
 export const getAllUsers = (req, res) => {
   try {
-
+ 
     if (users.length === 0) {
       return res.status(404).json({ message: "No users found" });
     }
@@ -15,7 +15,7 @@ export const getAllUsers = (req, res) => {
 export const getUserById = (req, res) => {
   try {
     const { id } = req.params;
-    const user= users.find((b) => b.id === parseInt(id));
+    const user = users.find((b) => b.id === parseInt(id));
 
     if (!user) {
       return res.status(404).json({ message: "User not found" });
